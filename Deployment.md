@@ -1,4 +1,4 @@
-## Deployment - Local
+## Local
 
 Before you begin, ensure you have installed the project dependencies locally:
 ```
@@ -36,7 +36,7 @@ Now you can start a local webserver using the WordPress CLI Tool.
 
 `php wp-cli.phar server --host=0.0.0.0 --port=80 --path=web`
 
-## Deployment - Heroku - Manual
+## Heroku - Manual
 #### Deploy using Heroku CLI (suggested for customization)
 If you want to deploy it yourself, please make sure that your environment
 is installed and configured. 
